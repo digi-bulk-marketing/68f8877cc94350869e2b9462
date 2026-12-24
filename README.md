@@ -1,6 +1,6 @@
 # Beta Sender Plus
 
-Beta Sender Plus by Beta Sender.
+Beta Sender Plus by ABC Marketing.
 
 ## Installation
 
